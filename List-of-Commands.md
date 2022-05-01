@@ -66,22 +66,61 @@ use:
 > uptime
 
 # dump
+Toggle rotor data dumping.
+Toggle rotor data dump. Send command again to toggle it off
+
+Uses:
+> dump
 
 # step
+Test rotor step response.
+
+Uses:
+> step <param>
+
+Have no idea what the params do
 
 # ram
+RAM inspect.
+
+Uses:
+> ram [start address 0x0 to 0x1fff]
 
 # eeprom
+EEPROM inspect and modify. reads and dumps eeprom
+
+Uses:
+> eeprom <r|w|e> <addr> <length>   /// eeprom r 0x0 0xff
 
 # pwmscan
+Scan coarse PWM speed control. performs rotor pwm scan
+
+Uses:
+> pwmscan
 
 # pwmcal
+Perform coarse PWM calibration.
+
+Uses:
+> pwmcal [stability tolerance] [measurement spins] [stabliizing timeout spins]
 
 # pwmopt
+Perform coarse PWM optimization search.
+
+Uses:
+> pwmopt
 
 # pwmgain
+Perform coarse/fine PWM gain measurement.
+
+Uses:
+> pwmgain
 
 # crash
+Crash system.
+
+Uses:
+> crash
 
 # isl58303
 Read/write to the isl58303 laser driver register
