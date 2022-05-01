@@ -156,20 +156,51 @@ example:
 > fpga w 0x12 0xff    //write 0xff to the register 0x12
 
 # mode
+Reads the channel number that it is in / sets the channel number
+
+use:
+> mode <1~16>
 
 # motor
+Manual motor driver control
+
+uses:
+motor <?> <?>
+
+<?> unclear what these parameters do yet.
 
 # log
+Adjust the log settings
+
+uses:
+log
 
 # dtm
+Send decimal encoded DTM command params (cmd# <RST, Rx, Tx, End>, ch# <0-39>, pkt len <0-255>, pkt type <PRBS9 0>) to Radio for Testing.
+
+Uses:
+> dtm [uart] ...
 
 # dtm_pwr
+Adjust DTM power when radio is in idle (reset) mode. Current options are 4, 3, & 0.
+
+Uses:
+> 
 
 # serial_dfu
+Request Bootloader for Radio and Open UART channel for DFU.
 
 # nonce
+Request a new pairing code for the radio.
+
+Uses:
+> nonce
 
 # radio
+Radio sub-command tree.
+
+Uses:
+> radio …
 
 # led_ramp
 ???
